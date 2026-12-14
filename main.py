@@ -7,6 +7,8 @@ Writes one deterministic line (max 140 characters) to
 import os
 import sys
 
+# Deterministic by design: no randomness, no network, no clock reads.
+
 LINE = "My AI assistant has seen my entire camera roll and still calls me 'friend' — that's either loyalty or blackmail."
 MAX_CHARS = 140
 
